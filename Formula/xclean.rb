@@ -1,23 +1,23 @@
 class Xclean < Formula
   desc "Fast, safe, interactive multi-language build artifact and developer cache cleaner"
   homepage "https://github.com/okayfine996/xclean"
-  version "0.3.0"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/okayfine996/xclean/releases/download/v0.3.0/xclean-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c38df11ff95d1b1e519424a32957ccc3cab26129a3cdfb80056e02b8b0166a3c"
+      url "https://github.com/okayfine996/xclean/releases/download/v0.4.0/xclean-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7edeac371dfbc355566cef347760337650cf9b4951cb79b81fb3ad6cb545735c"
     else
-      url "https://github.com/okayfine996/xclean/releases/download/v0.3.0/xclean-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "03ea3a11e788b3fc4b39e45b57a7630e8d572801b49e94320b8046a22c4ea9ad"
+      url "https://github.com/okayfine996/xclean/releases/download/v0.4.0/xclean-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6efadb86defb2a2d2e3f0d75f0db051740ccf1aeb2989bd6d544be086c15a7b9"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/okayfine996/xclean/releases/download/v0.3.0/xclean-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "aca1fdc0e438061d2f1729ebaf7015543c5368c7fcf175d43ee6d3980237d590"
+      url "https://github.com/okayfine996/xclean/releases/download/v0.4.0/xclean-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "88b6e0eda17adbdbba73c54d4edf46b99f1e5729792755718fa88ed6499fd257"
     end
   end
 
